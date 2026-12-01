@@ -35,7 +35,7 @@ Google profile, a job board or an ad library. No database, no scraping of privat
 
 | # | Signal | How to spot it | Who it's for | Open with |
 |---|---|---|---|---|
-| 9 | **Profile not claimed** | "Own this business?" shows on their Google profile | Local SEO, agencies | "Your Google profile isn't claimed: anyone can suggest edits to it." |
+| 9 | **Profile not claimed** | "Own this business?" shows on their Google profile | Local SEO, agencies | "Your Google profile isn't claimed yet, so you can't answer reviews or fix your hours." |
 | 10 | **No hours** | No opening hours on the profile | Local SEO | "Google shows no hours for you, so it can't say you're open." |
 | 11 | **No description** | The "From the business" box is empty | Local SEO, copywriters | |
 | 12 | **Few photos** | Under 5 photos, or none | Photographers, local SEO | |
